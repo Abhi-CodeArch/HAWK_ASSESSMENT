@@ -1,4 +1,4 @@
-# app/main.py
+
 from fastapi import FastAPI, HTTPException
 from .db import create_db
 from .schemas import LessonCreate, CompleteRequest
@@ -6,7 +6,7 @@ from .crud import get_course_lessons, add_lesson_to_course, complete_lesson, get
 
 app = FastAPI(title="Assignment 3 - Lessons (minimal)")
 
-# make sure DB tables exist
+
 create_db()
 
 @app.get("/")

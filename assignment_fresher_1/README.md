@@ -163,5 +163,4 @@ assignment_fresher_1/test.db
 | SQLite + SQLAlchemy Integration | ✔ Completed |
 
 ---
-
 🚀
